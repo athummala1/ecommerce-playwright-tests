@@ -7,7 +7,7 @@ export class RegistrationPage {
     await heading.waitFor({ state: 'visible', timeout: 10000 });
     return heading.isVisible();
   }
-
+//Filling the registration form
   async fillRegistrationForm(data: {
     firstName: string;
     lastName: string;
